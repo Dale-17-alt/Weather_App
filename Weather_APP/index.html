@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <body>
+
+<div class="container">
+
+<header>
+    <h1>Weather App</h1>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Enter city name">
+
+        <button id="searchBtn">
+            Search
+        </button>
+    </div>
+</header>
+
+    <main>
+
+        <!-- Error Message -->
+        <p id="error"></p>
+
+        <!-- Loading Message -->
+        <p id="loading"></p>
+
+        <!-- Current Weather -->
+        <section class="current-weather">
+
+            <div id="weatherIcon">☀️</div>
+
+            <h2 id="cityName">City</h2>
+
+            <h3 id="temperature">0°C</h3>
+
+            <p id="description">Weather Description</p>
+
+        </section>
+
+        <!-- Weather Stats -->
+        <section class="stats">
+
+            <div>
+                <h4>Humidity</h4>
+                <p id="humidity">0%</p>
+            </div>
+
+            <div>
+                <h4>Wind Speed</h4>
+                <p id="wind">0 km/h</p>
+            </div>
+
+            <div>
+                <h4>UV Index</h4>
+                <p>Not Available</p>
+            </div>
+
+        </section>
+
+        <!-- Forecast -->
+        <section>
+
+            <h2>5-Day Forecast</h2>
+
+            <div id="forecast">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
